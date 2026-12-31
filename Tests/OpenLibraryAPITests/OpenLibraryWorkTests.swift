@@ -35,7 +35,7 @@ struct OpenLibraryWorkTests {
       work.coverImageURL?.absoluteString == "https://covers.openlibrary.org/b/id/6498519-L.jpg")
   }
 
-  @Test func testOpenLibraryAPIWorkEndpoint() async throws {
+  @Test func testOpenLibraryAPIWorkEndpointLive() async throws {
     let api = OpenLibraryAPI()
     let work = try await api.getWork(workKey: "OL45804W")
 

@@ -35,7 +35,7 @@ struct OpenLibraryWorkExtrasTests {
     #expect(response.totalCount == 44018)
   }
 
-  @Test func testOpenLibraryAPIWorkRatingsEndpoint() async throws {
+  @Test func testOpenLibraryAPIWorkRatingsEndpointLive() async throws {
     let api = OpenLibraryAPI()
     let response = try await api.getWorkRatings(workKey: "OL18020194W")
 
@@ -43,7 +43,7 @@ struct OpenLibraryWorkExtrasTests {
     #expect(response.counts[stars: 5] ?? 0 > 0)
   }
 
-  @Test func testOpenLibraryAPIWorkBookshelvesEndpoint() async throws {
+  @Test func testOpenLibraryAPIWorkBookshelvesEndpointLive() async throws {
     let api = OpenLibraryAPI()
     let response = try await api.getWorkBookshelves(workKey: "OL18020194W")
 
