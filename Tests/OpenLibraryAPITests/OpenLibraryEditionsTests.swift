@@ -16,7 +16,7 @@ struct OpenLibraryEditionsTests {
     #expect(response.entries.count == 4)
   }
 
-  @Test func testOpenLibraryAPIEditionsEndpoint() async throws {
+  @Test func testOpenLibraryAPIEditionsEndpointLive() async throws {
     // Pattern Recognition work key — has some wonky editions
     let key = "OL15014715W"
 

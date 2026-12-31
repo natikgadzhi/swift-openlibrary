@@ -29,7 +29,7 @@ struct OpenLibrarySearchTests {
         == "https://covers.openlibrary.org/b/id/\(work.coverImageID!)-L.jpg")
   }
 
-  @Test func testOpenLibraryAPISearchEndpoint() async throws {
+  @Test func testOpenLibraryAPISearchEndpointLive() async throws {
     let api = OpenLibraryAPI()
     do {
       let response = try await api.search(query: "Pattern Recognition")
